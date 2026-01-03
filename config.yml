@@ -1,0 +1,16 @@
+github:
+  api_token: null # Optional, for higher rate limits
+  search_query: "language:python stars:>100"
+  max_repos: 10
+joern:
+  install_path: "/home/sagnnik/bin/joern/joern-cli" # Detected Joern installation
+  timeout_seconds: 300
+output:
+  cpg_json_dir: "./dataset/cpg_json"
+  pyg_dataset_dir: "./dataset/pyg_dataset"
+  repos_metadata_dir: "./dataset/repos_metadata"
+  temp_clone_dir: "/tmp/cpg_repos"
+processing:
+  parallel_workers: 4
+  cleanup_repos: true
+  skip_on_error: true
